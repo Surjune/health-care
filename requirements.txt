@@ -1,0 +1,12 @@
+streamlit
+supabase
+pandas
+numpy
+plotly
+pillow
+openai
+agno
+google-generativeai
+duckduckgo-search
+reportlab
+firebase-admin
